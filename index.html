@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MCLAREN EXPERIENCE — Почувствуй скорость</title>
+<meta name="description" content="Тест-драйв суперкаров McLaren. Выберите модель, запишитесь на тест-драйв.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav" id="top">
+  <div class="nav__inner container">
+    <a href="#top" class="nav__logo">MCLAREN<span>EXPERIENCE</span></a>
+    <nav class="nav__links" id="navLinks">
+      <a href="#models">Модели</a>
+      <a href="#contact">Тест-драйв</a>
+    </nav>
+    <button class="nav__toggle" id="navToggle" aria-label="Открыть меню" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ЭКРАН 1: HERO -->
+<section class="hero" id="hero">
+  <div class="hero__bg" aria-hidden="true">
+    <img src="images/hero.jpg" alt="" class="hero__photo">
+  </div>
+  <div class="container hero__content">
+    <p class="eyebrow">Тест-драйв центр</p>
+    <h1>Почувствуй максимум.<br>Испытай&nbsp;<span class="accent">McLaren</span>.</h1>
+    <p class="hero__sub">Без записи в лист ожидания и лишних формальностей — выберите модель и приезжайте на тест-драйв уже на этой неделе.</p>
+    <div class="hero__actions">
+      <a href="#contact" class="btn btn--primary" data-scroll>Записаться на тест-драйв</a>
+      <a href="#models" class="btn btn--ghost" data-scroll>Смотреть модели</a>
+    </div>
+    <p class="hero__disclaimer">Демо-проект, не является официальным сайтом McLaren Automotive.</p>
+  </div>
+  <a href="#models" class="hero__scroll" data-scroll aria-label="Пролистать вниз">
+    <svg viewBox="0 0 24 24" width="22" height="22"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </a>
+</section>
+
+<!-- ЭКРАН 2: КАТАЛОГ МОДЕЛЕЙ -->
+<section class="models" id="models">
+  <div class="container">
+    <p class="section__eyebrow">Модельный ряд</p>
+    <h2 class="section__title">Выберите свой McLaren</h2>
+    <p class="section__lead">Четыре характера, одна философия скорости. Нажмите «Подробнее», чтобы увидеть характеристики.</p>
+
+    <div class="grid" id="modelGrid">
+      <article class="card" data-model="750S">
+        <div class="card__media"><img src="images/model-750s.jpg" alt="McLaren 750S Coupe" loading="lazy"></div>
+        <h3>750S Coupe</h3>
+        <p>Эволюция суперкара: острая управляемость и мощность V8 без турбоямы.</p>
+        <button class="card__link" data-open-modal="750S">Подробнее →</button>
+      </article>
+
+      <article class="card" data-model="Artura">
+        <div class="card__media"><img src="images/model-artura.jpg" alt="McLaren Artura" loading="lazy"></div>
+        <h3>Artura</h3>
+        <p>Гибридная архитектура нового поколения: мгновенный отклик и экономичность.</p>
+        <button class="card__link" data-open-modal="Artura">Подробнее →</button>
+      </article>
+
+      <article class="card" data-model="720S">
+        <div class="card__media"><img src="images/model-720s.jpg" alt="McLaren 720S Coupe" loading="lazy"></div>
+        <h3>720S Coupe</h3>
+        <p>Икона бренда: лёгкий карбоновый монокок и обзор в стиле кабины истребителя.</p>
+        <button class="card__link" data-open-modal="720S">Подробнее →</button>
+      </article>
+
+      <article class="card" data-model="GT">
+        <div class="card__media"><img src="images/model-gt.jpg" alt="McLaren GT" loading="lazy"></div>
+        <h3>GT</h3>
+        <p>Суперкар для дальних дорог: комфорт, багажник и характер McLaren.</p>
+        <button class="card__link" data-open-modal="GT">Подробнее →</button>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Модалка с характеристиками -->
+<div class="modal" id="modal" aria-hidden="true">
+  <div class="modal__backdrop" data-close-modal></div>
+  <div class="modal__panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal__close" data-close-modal aria-label="Закрыть">&times;</button>
+    <h3 id="modalTitle">—</h3>
+    <ul class="modal__specs" id="modalSpecs"></ul>
+    <a href="#contact" class="btn btn--primary" data-close-modal data-scroll>Записаться на тест-драйв</a>
+  </div>
+</div>
+
+<!-- ЭКРАН 3: CTA + ФОРМА -->
+<section class="contact" id="contact">
+  <div class="container contact__inner">
+    <div class="contact__info">
+      <p class="section__eyebrow">Тест-драйв</p>
+      <h2 class="section__title">Готовы почувствовать скорость?</h2>
+      <p class="section__lead">Оставьте заявку — менеджер перезвонит в течение 15 минут и подберёт удобное время.</p>
+      <ul class="guarantees">
+        <li>Тест-драйв бесплатно, без обязательств</li>
+        <li>Инструктор-профессионал рядом с вами</li>
+        <li>Полный список моделей в наличии</li>
+        <li>Перезвон в течение 15 минут</li>
+      </ul>
+    </div>
+
+    <form class="form" id="leadForm" novalidate>
+      <h3>Заявка на тест-драйв</h3>
+
+      <div class="field">
+        <label for="name">Имя</label>
+        <input type="text" id="name" name="name" placeholder="Как к вам обращаться?" autocomplete="name">
+        <span class="field__error" id="nameError"></span>
+      </div>
+
+      <div class="field">
+        <label for="phone">Телефон</label>
+        <input type="tel" id="phone" name="phone" placeholder="+7 (___) ___-__-__" autocomplete="tel">
+        <span class="field__error" id="phoneError"></span>
+      </div>
+
+      <div class="field">
+        <label for="model">Интересующая модель</label>
+        <select id="model" name="model">
+          <option value="">Не важно, посоветуйте</option>
+          <option value="750S">750S Coupe</option>
+          <option value="Artura">Artura</option>
+          <option value="720S">720S Coupe</option>
+          <option value="GT">GT</option>
+        </select>
+      </div>
+
+      <label class="checkbox">
+        <input type="checkbox" id="consent" name="consent">
+        <span>Согласен на обработку персональных данных</span>
+      </label>
+      <span class="field__error" id="consentError"></span>
+
+      <button type="submit" class="btn btn--primary btn--block" id="submitBtn">Отправить заявку</button>
+
+      <p class="form__success" id="formSuccess" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <p>© 2026 McLaren Experience — учебный демо-проект, сделан в рамках тестового задания. Не является официальным ресурсом McLaren Automotive Limited.</p>
+    <p class="footer__credits">
+      Фото: Tokumeigakarinoaoshima, Calreyn88, Trans-nyan, Matti Blume / Wikimedia Commons, лицензия
+      <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA</a>.
+    </p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
